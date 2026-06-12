@@ -1,6 +1,6 @@
 # Hi there 👋
 
-# 👩‍💻 Harini Nagarajan – Experience & Projects
+# 👩‍💻 Harini Nagarajan – Experience & Skills
 
 Welcome to my portfolio repository! This space showcases the projects, technical skills, and practical experience I have gained through internships, self-learning, and real-world development. My interests lie in UI/UX design, Frontend development, and creating solutions that deliver meaningful user experiences.
 
